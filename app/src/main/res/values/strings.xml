@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rangefinder Cam</string>
+    <string name="mode_photo">PHOTO</string>
+    <string name="mode_video">VIDEO</string>
+    <string name="label_caps_dump">CAPS</string>
+    <string name="label_share_json">SHARE JSON</string>
+    <string name="label_refresh">REFRESH</string>
+    <string name="label_open_soak">SOAK TEST</string>
+    <string name="label_back">BACK</string>
+    <string name="label_share_log">SHARE LOG</string>
+    <string name="label_run_soak">RUN SOAK</string>
+    <string name="label_stop_soak">STOP</string>
+    <string name="label_grant_permissions">GRANT PERMISSIONS</string>
+    <string name="msg_permissions_required">Camera and microphone permissions are required to operate Rangefinder Cam.</string>
+    <string name="cd_shutter">Capture or record</string>
+    <string name="cd_gallery_thumb">Open latest media in gallery</string>
+    <string name="cd_caps_dump">Open hardware capability dump</string>
+    <string name="cd_mode_photo">Switch to photo mode</string>
+    <string name="cd_mode_video">Switch to video mode</string>
+    <string name="cd_video_quality">Toggle video resolution and frame rate</string>
+    <string name="cd_flip_camera">Switch front or rear camera</string>
+    <string name="cd_viewfinder">Camera viewfinder, tap to focus</string>
+    <string name="cd_share_json">Share capability_dump.json</string>
+    <string name="cd_refresh_caps">Refresh camera capabilities</string>
+    <string name="cd_open_soak">Open debug soak test</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="notif_channel_recording">Video Recording</string>
+    <string name="notif_recording_title">Rangefinder Cam Recording</string>
+    <string name="notif_recording_text">Recording video in progress</string>
+</resources>

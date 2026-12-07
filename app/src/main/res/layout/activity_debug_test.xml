@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootDebug"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/rf_bg"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/rf_surface"
+        android:gravity="center_vertical"
+        android:minHeight="48dp"
+        android:orientation="horizontal"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="6dp">
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_button_border"
+            android:contentDescription="@string/cd_back"
+            android:fontFamily="monospace"
+            android:gravity="center"
+            android:minWidth="64dp"
+            android:paddingHorizontal="12dp"
+            android:text="@string/label_back"
+            android:textColor="@color/rf_text_primary"
+            android:textSize="12sp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:fontFamily="monospace"
+            android:text="DEBUG SOAK"
+            android:textColor="@color/rf_text_primary"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/btnShareLog"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_button_border"
+            android:contentDescription="@string/label_share_log"
+            android:fontFamily="monospace"
+            android:gravity="center"
+            android:paddingHorizontal="12dp"
+            android:text="@string/label_share_log"
+            android:textColor="@color/rf_accent"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/rf_border" />
+
+    <!-- Small live 4:3 viewfinder for real Camera2 soak cycles -->
+    <com.syaepuddin.leicam.ui.ViewfinderView
+        android:id="@+id/debugViewfinder"
+        android:layout_width="200dp"
+        android:layout_height="267dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="8dp"
+        android:contentDescription="@string/cd_viewfinder" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/btnCycleCount"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginEnd="8dp"
+            android:background="@drawable/bg_button_border"
+            android:contentDescription="Select soak cycle count"
+            android:fontFamily="monospace"
+            android:gravity="center"
+            android:paddingHorizontal="12dp"
+            android:text="CYCLES: 10"
+            android:textColor="@color/rf_text_primary"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/btnRunSoak"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_button_accent"
+            android:contentDescription="@string/label_run_soak"
+            android:fontFamily="monospace"
+            android:gravity="center"
+            android:text="@string/label_run_soak"
+            android:textColor="@color/rf_accent"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/btnStopSoak"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_button_border"
+            android:contentDescription="@string/label_stop_soak"
+            android:fontFamily="monospace"
+            android:gravity="center"
+            android:paddingHorizontal="14dp"
+            android:text="@string/label_stop_soak"
+            android:textColor="@color/rf_text_secondary"
+            android:textSize="12sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvSoakSummary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/rf_surface"
+        android:fontFamily="monospace"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="8dp"
+        android:text="IDLE · PASS 0 · FAIL 0"
+        android:textColor="@color/rf_text_primary"
+        android:textSize="16sp" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/rf_border" />
+
+    <ScrollView
+        android:id="@+id/scrollLog"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="12dp">
+
+        <TextView
+            android:id="@+id/tvSoakLog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:textColor="@color/rf_text_secondary"
+            android:textIsSelectable="true"
+            android:textSize="12sp" />
+    </ScrollView>
+
+</LinearLayout>
